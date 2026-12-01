@@ -129,6 +129,16 @@ export default function ResourcesPage() {
 
   const resources = [
     {
+      title: "Tienes 30 días para hacer esto y estar protegido ante la STPS en 2027",
+      description: "Registro electrónico de jornada y semana de 46 h desde el 1° de enero. Descarga gratis la Guía Nommy: Ley de 40 horas.",
+      category: "Compliance",
+      icon: BookOpen,
+      image: "/blog/ley-40-horas-portada.jpeg",
+      link: "/blog/ley-40-horas-stps-2027",
+      readTime: "2 min de lectura",
+      date: "1 Dic 2026",
+    },
+    {
       title: "Retención de talento en México: cómo una app de RH ayuda a que tu equipo se quede",
       description: "6 estrategias de retención de talento y cómo la app de Nommy mejora la experiencia de tu equipo.",
       category: "Talento",

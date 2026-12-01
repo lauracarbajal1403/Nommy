@@ -9,6 +9,10 @@ const EBOOK_LABELS: Record<string, { subjectTag: string; heading: string }> = {
     subjectTag: "Ebook 40 Horas",
     heading: "Nuevo lead — Ebook 40 Horas Laborales",
   },
+  "guia-ley-40-horas": {
+    subjectTag: "Guía Ley 40 Horas (blog STPS 2027)",
+    heading: "Nuevo lead — Guía Nommy: Ley de 40 horas",
+  },
   multas: {
     subjectTag: "Ebook Multas 2026",
     heading: "Nuevo lead — Ebook Multas 2026",
@@ -18,7 +22,7 @@ const EBOOK_LABELS: Record<string, { subjectTag: string; heading: string }> = {
 export async function POST(request: Request) {
   try {
     const body = await request.json()
-    const { name, lastName, email, phone, company, ebook } = body
+    const { name, lastName, email, phone, company, ebook, employees, role } = body
 
     // Si no llega un "ebook" reconocido, usamos un label genérico en vez de fallar.
     const label = EBOOK_LABELS[ebook] ?? {
@@ -43,6 +47,8 @@ export async function POST(request: Request) {
                 <p><strong>Email:</strong> ${email}</p>
                 <p><strong>Teléfono:</strong> ${phone}</p>
                 <p><strong>Empresa:</strong> ${company || "No especificada"}</p>
+                ${employees ? `<p><strong>Número de colaboradores:</strong> ${employees}</p>` : ""}
+                ${role ? `<p><strong>Rol:</strong> ${role}</p>` : ""}
               </div>
               <div style="text-align:center;padding:20px;font-size:12px;color:#888;">
                 Este lead descargó: ${label.subjectTag}
