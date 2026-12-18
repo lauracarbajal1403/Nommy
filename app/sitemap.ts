@@ -40,6 +40,7 @@ const ENTRIES: Entry[] = [
   { path: "/blog/software-de-nomina-para-despachos-contables", priority: 0.6, changeFrequency: "monthly" },
   { path: "/blog/retencion-de-talento-app-de-recursos-humanos", priority: 0.6, changeFrequency: "monthly" },
   { path: "/blog/ley-40-horas-stps-2027", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/blog/registro-electronico-jornada-laboral-stps", priority: 0.6, changeFrequency: "monthly" },
   { path: "/landing", priority: 0.5, changeFrequency: "monthly" },
   { path: "/terminos", priority: 0.3, changeFrequency: "yearly" },
   { path: "/aviso", priority: 0.3, changeFrequency: "yearly" },

@@ -129,6 +129,17 @@ export default function ResourcesPage() {
 
   const resources = [
     {
+      title: "Registro electrónico de jornada laboral: qué publicó la STPS y cuándo te toca cumplir",
+      description:
+        "La STPS publicó en el DOF las reglas del registro electrónico de jornada. Conoce tu fecha según el tamaño de tu empresa y qué debes registrar.",
+      category: "Compliance",
+      icon: BookOpen,
+      image: "/registro-jornada-portada.jpg",
+      link: "/blog/registro-electronico-jornada-laboral-stps",
+      readTime: "6 min de lectura",
+      date: "18 Dic 2026",
+    },
+    {
       title: "Tienes 30 días para hacer esto y estar protegido ante la STPS en 2027",
       description: "Registro electrónico de jornada y semana de 46 h desde el 1° de enero. Descarga gratis la Guía Nommy: Ley de 40 horas.",
       category: "Compliance",
